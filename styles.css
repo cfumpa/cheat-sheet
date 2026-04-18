@@ -1,0 +1,44 @@
+/* styles.css */
+* {
+  box-sizing: border-box;
+}
+body{
+    font-family: monospace;
+    background-color: rgba(221, 223, 230, 0.89);
+    font-weight: bold;
+}
+.table-one, .table-two {
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+    border: 2px solid rgb(141, 15, 131);
+    border-collapse: collapse;
+
+
+}
+h1{
+    text-align: center;
+    font-weight: bold;
+    color: black;
+}
+h2{
+    text-align: center;
+    font-weight: bold;
+    color: blueviolet;
+}
+tr{
+    border-bottom: 1px solid rgb(141, 15, 131);
+    border-right: 2px solid rgb(141, 15, 131);
+    height: 20px;
+}
+th{
+    font-weight: bold;
+    color: black;
+    background-color: rgb(238, 149, 238);
+        border-right: 2px solid rgb(141, 15, 131);
+        padding: 5px;   
+}
+td{
+    border-right: 2px solid rgb(141, 15, 131);
+    padding: 5px;
+}
